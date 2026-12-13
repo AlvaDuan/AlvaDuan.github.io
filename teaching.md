@@ -8,7 +8,7 @@ permalink: /teaching/
 - **Graduate**
 - **Teaching Year:** 2026 Fall, 2025 Fall
 - **Lecturer**
--<a href="https://jie-duan.com/files/EconPredict2026.pdf" target="_blank" rel="noopener noreferrer">**Teaching Evaluation 2026**</a>,  <a href="https://jie-duan.com/files/EconomicsPredictionEvaluation.pdf" target="_blank" rel="noopener noreferrer">**Teaching Evaluation 2025**</a>
+- <a href="https://jie-duan.com/files/EconPredict2026.pdf" target="_blank" rel="noopener noreferrer">**Teaching Evaluation 2026**</a>,  <a href="https://jie-duan.com/files/EconomicsPredictionEvaluation.pdf" target="_blank" rel="noopener noreferrer">**Teaching Evaluation 2025**</a>
 
 ### The Economics of AI
 - **Graduate**
