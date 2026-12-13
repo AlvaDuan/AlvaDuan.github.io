@@ -6,15 +6,15 @@ permalink: /teaching/
 
 ### Economic Forecasting Methods
 - **Graduate**
-- **Teaching Year:** 2025 Fall
+- **Teaching Year:** 2026 Fall, 2025 Fall
 - **Lecturer**
-- <a href="https://jie-duan.com/files/EconomicsPredictionEvaluation.pdf" target="_blank" rel="noopener noreferrer">**Teaching Evaluation**</a>
+-<a href="https://jie-duan.com/files/EconPredict2026.pdf" target="_blank" rel="noopener noreferrer">**Teaching Evaluation 2026**</a>,  <a href="https://jie-duan.com/files/EconomicsPredictionEvaluation.pdf" target="_blank" rel="noopener noreferrer">**Teaching Evaluation 2025**</a>
 
 ### The Economics of AI
 - **Graduate**
-- **Teaching Year:** 2025 Fall
+- **Teaching Year:** 2026 Fall, 2025 Fall 
 - **Lecturer**
-- <a href="https://jie-duan.com/files/AIEconomicsEvaluation.pdf" target="_blank" rel="noopener noreferrer">**Teaching Evaluation**</a>
+- <a href="https://jie-duan.com/files/AIEcon2026.pdf" target="_blank" rel="noopener noreferrer">**Teaching Evaluation 2026**</a>, <a href="https://jie-duan.com/files/AIEconomicsEvaluation.pdf" target="_blank" rel="noopener noreferrer">**Teaching Evaluation 2025**</a>
 
 ### EC5102/EC5102R Macroeconomic Theory
 - **Graduate**
